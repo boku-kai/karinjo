@@ -1,0 +1,283 @@
+{
+ "id": "w240",
+ "repo": "karinjo",
+ "repository": "https://github.com/boku-kai/karinjo",
+ "title": "華林帖",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852139",
+   "title": "華林帖",
+   "year": 1882,
+   "source": "https://dl.ndl.go.jp/pid/852139",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852139/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852139/images/001.jpg",
+     "thumb": "ndl/852139/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000001",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      149,
+      226,
+      2353,
+      2754
+     ]
+    },
+    {
+     "file": "ndl/852139/images/002.jpg",
+     "thumb": "ndl/852139/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000002",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      183,
+      223,
+      2353,
+      2754
+     ]
+    },
+    {
+     "file": "ndl/852139/images/003.jpg",
+     "thumb": "ndl/852139/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000003",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      189,
+      223,
+      2391,
+      2754
+     ]
+    },
+    {
+     "file": "ndl/852139/images/004.jpg",
+     "thumb": "ndl/852139/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000004",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      169,
+      220,
+      2351,
+      2751
+     ]
+    },
+    {
+     "file": "ndl/852139/images/005.jpg",
+     "thumb": "ndl/852139/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000005",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      209,
+      235,
+      2348,
+      2754
+     ]
+    },
+    {
+     "file": "ndl/852139/images/006.jpg",
+     "thumb": "ndl/852139/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000006",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      200,
+      218,
+      2379,
+      2754
+     ]
+    },
+    {
+     "file": "ndl/852139/images/007.jpg",
+     "thumb": "ndl/852139/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000007",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      226,
+      240,
+      2342,
+      2754
+     ]
+    },
+    {
+     "file": "ndl/852139/images/008.jpg",
+     "thumb": "ndl/852139/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000008",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      238,
+      226,
+      2348,
+      2751
+     ]
+    },
+    {
+     "file": "ndl/852139/images/009.jpg",
+     "thumb": "ndl/852139/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000009",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      232,
+      200,
+      2379,
+      2751
+     ]
+    },
+    {
+     "file": "ndl/852139/images/010.jpg",
+     "thumb": "ndl/852139/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000010",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      223,
+      232,
+      2348,
+      2748
+     ]
+    },
+    {
+     "file": "ndl/852139/images/011.jpg",
+     "thumb": "ndl/852139/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000011",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      249,
+      235,
+      2353,
+      2748
+     ]
+    },
+    {
+     "file": "ndl/852139/images/012.jpg",
+     "thumb": "ndl/852139/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000012",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      229,
+      218,
+      2391,
+      2748
+     ]
+    },
+    {
+     "file": "ndl/852139/images/013.jpg",
+     "thumb": "ndl/852139/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000013",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      226,
+      232,
+      2345,
+      2746
+     ]
+    },
+    {
+     "file": "ndl/852139/images/014.jpg",
+     "thumb": "ndl/852139/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000014",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      258,
+      240,
+      2342,
+      2746
+     ]
+    },
+    {
+     "file": "ndl/852139/images/015.jpg",
+     "thumb": "ndl/852139/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000015",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      238,
+      215,
+      2425,
+      2800
+     ]
+    },
+    {
+     "file": "ndl/852139/images/016.jpg",
+     "thumb": "ndl/852139/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000016",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      209,
+      169,
+      2388,
+      2791
+     ]
+    },
+    {
+     "file": "ndl/852139/images/017.jpg",
+     "thumb": "ndl/852139/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/852139/R0000017",
+     "width": 2863,
+     "height": 3120,
+     "rect": [
+      232,
+      175,
+      2391,
+      2800
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 692,
+  "books": [
+   {
+    "book": "華林帖 (1882 年の刊本)",
+    "year": "1882",
+    "source": "https://dl.ndl.go.jp/pid/852139",
+    "holder": "国立国会図書館",
+    "count": 692,
+    "scripts": {
+     "行書": 692
+    }
+   }
+  ]
+ }
+}
